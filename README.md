@@ -11,7 +11,7 @@ Engineering with Generative AI, WS 2026/27. This repository is used for all thre
 | `data/abstracts/` | The abstracts, downloaded once from the arXiv API and cached, so every run uses the same text |
 | `outputs/` | Model answers, one file per pair and strategy (`<pair>__<strategy>.json`) |
 | `test_conflicts.py` | Small tests for output parsing and the gold-label schema |
-| Report | The two-page report is submitted separately via OLAT |
+| Report | The report is submitted separately via OLAT |
 
 ## The three pairs
 
