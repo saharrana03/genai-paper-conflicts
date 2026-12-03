@@ -1,0 +1,21 @@
+{
+  "pair_id": "rana-pair2",
+  "domain": "computer science (language model scaling)",
+  "paper_a": {
+    "title": "Scaling Laws for Neural Language Models",
+    "authors": "Jared Kaplan, Sam McCandlish, Tom Henighan, Tom B. Brown, Benjamin Chess, Rewon Child, Scott Gray, Alec Radford, Jeffrey Wu, Dario Amodei",
+    "year": 2020,
+    "doi_or_url": "https://arxiv.org/abs/2001.08361"
+  },
+  "paper_b": {
+    "title": "Training Compute-Optimal Large Language Models",
+    "authors": "Jordan Hoffmann, Sebastian Borgeaud, Arthur Mensch, Elena Buchatskaya, Trevor Cai, et al. (22 authors)",
+    "year": 2022,
+    "doi_or_url": "https://arxiv.org/abs/2203.15556"
+  },
+  "conflicting_claim": "With a growing compute budget, model size should grow much faster than the number of training tokens.",
+  "conflict_type": "effect_size_disagreement",
+  "evidence_a": "Section 1.2 (Eqs. 1.7 and 1.8) and Section 1.1: compute-efficient training follows N proportional to C^0.73 and D proportional to C^0.27, so most extra compute should go into a bigger model trained on relatively little data and stopped well before convergence.",
+  "evidence_b": "Sections 3.1 to 3.3 and Table 2 (Section 3.4): three independent fits give a = 0.50, 0.49, 0.46 for model size and b = 0.50, 0.51, 0.54 for tokens, against Kaplan's a = 0.73, b = 0.27. Table 1 and abstract: Chinchilla (70B parameters, 1.4T tokens) beats Gopher (280B, 300B tokens) with the same compute, 67.5% average MMLU, more than 7 points higher.",
+  "explanation": "Both papers agree that model size and data should both grow with compute, but they estimate very different exponents: 0.73 vs about 0.5 for model size. Paper B says Paper A's estimate is biased because it used one fixed learning-rate schedule and token count for all runs and mostly small models under 100M parameters (Section 2). Paper B's practical conclusion is that large models like Gopher were undertrained, and Chinchilla backs this up."
+}

@@ -1,0 +1,21 @@
+{
+  "pair_id": "rana-pair1",
+  "domain": "computer science (recommender systems)",
+  "paper_a": {
+    "title": "Neural Collaborative Filtering",
+    "authors": "Xiangnan He, Lizi Liao, Hanwang Zhang, Liqiang Nie, Xia Hu, Tat-Seng Chua",
+    "year": 2017,
+    "doi_or_url": "https://arxiv.org/abs/1708.05031"
+  },
+  "paper_b": {
+    "title": "Neural Collaborative Filtering vs. Matrix Factorization Revisited",
+    "authors": "Steffen Rendle, Walid Krichene, Li Zhang, John Anderson",
+    "year": 2020,
+    "doi_or_url": "https://arxiv.org/abs/2005.09683"
+  },
+  "conflicting_claim": "Replacing the dot product of matrix factorization with a learned MLP similarity (NeuMF) gives better top-10 recommendations on MovieLens-1M and Pinterest.",
+  "conflict_type": "methodological_disagreement",
+  "evidence_a": "Section 4.1 and Table 1: MovieLens-1M and Pinterest, leave-one-out, each test item ranked against 100 sampled items, HR@10 and NDCG@10, baselines ItemPop, ItemKNN, BPR, eALS. Section 4.2 (RQ1), Figures 4 and 5: NeuMF reported as the best performer on both datasets, significantly outperforming the state-of-the-art baselines.",
+  "evidence_b": "Section 3.3, Figure 2: a well-tuned dot-product MF is best on all metrics and all embedding sizes but one. Section 3.4, Table 1 (HR@10 / NDCG@10): MovieLens MF 0.7294 / 0.4523 vs NeuMF 0.7093 / 0.4349; Pinterest MF 0.8895 / 0.5794 vs NeuMF 0.8777 / 0.5576. Section 4, Figure 3: an MLP has trouble even learning a plain dot product.",
+  "explanation": "Paper B uses the same published splits, metrics and evaluation code, trains a carefully tuned plain dot-product MF itself, and compares it with the NeuMF and MLP numbers reported for Paper A; the tuned MF wins. Paper B also points out that those NeuMF and MLP numbers had their stopping iteration selected on the test set, so they are likely too optimistic (Sections 3.4 and 3.5), and that Paper A's own MF-style component (GMF) scored much worse than a tuned MF (Section 3.3.3). The disagreement comes from baseline tuning and the evaluation procedure, not from different data."
+}

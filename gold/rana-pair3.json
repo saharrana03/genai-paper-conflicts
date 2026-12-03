@@ -1,0 +1,21 @@
+{
+  "pair_id": "rana-pair3",
+  "domain": "computer science (LLM evaluation)",
+  "paper_a": {
+    "title": "Emergent Abilities of Large Language Models",
+    "authors": "Jason Wei, Yi Tay, Rishi Bommasani, Colin Raffel, Barret Zoph, Sebastian Borgeaud, Dani Yogatama, Maarten Bosma, Denny Zhou, Donald Metzler, Ed H. Chi, Tatsunori Hashimoto, Oriol Vinyals, Percy Liang, Jeff Dean, William Fedus",
+    "year": 2022,
+    "doi_or_url": "https://arxiv.org/abs/2206.07682"
+  },
+  "paper_b": {
+    "title": "Are Emergent Abilities of Large Language Models a Mirage?",
+    "authors": "Rylan Schaeffer, Brando Miranda, Sanmi Koyejo",
+    "year": 2023,
+    "doi_or_url": "https://arxiv.org/abs/2304.15004"
+  },
+  "conflicting_claim": "Large language models show emergent abilities: performance near random at small scale that jumps sharply and unpredictably above a threshold scale.",
+  "conflict_type": "definition_scope_mismatch",
+  "evidence_a": "Section 2: an ability is emergent if it is absent in smaller models and present in larger ones. Section 3, Figure 2 (panels A to H): few-shot BIG-Bench tasks, TruthfulQA, MMLU and others stay near random and then rise sharply, measured mostly with accuracy, exact match or BLEU. Section 5.1 admits exact match may hide gradual gains but calls this an incomplete explanation.",
+  "evidence_b": "Section 3, Figures 3 and 4: on GPT-3/InstructGPT arithmetic tasks of the kind Paper A reports as emergent (2-digit multiplication, 4-digit addition), swapping accuracy for token edit distance gives smooth, predictable curves. Section 4, Figure 5: emergence appears under at most 5 of 39 BIG-Bench metrics, and over 92% of claimed emergent abilities are measured with Multiple Choice Grade or Exact String Match. Section 5: emergence is produced in vision models just by choosing a threshold metric.",
+  "explanation": "The papers look at the same model families and the same kind of tasks but disagree on what counts as emergence. Paper A reads sharp jumps under exact-match and accuracy metrics as a qualitative change in the model, while Paper B shows those jumps mostly vanish under continuous metrics, so they come from the metric rather than from the model. Paper B does not claim emergence is impossible (Section 7), only that the reported cases are likely an artifact of how performance is measured."
+}
