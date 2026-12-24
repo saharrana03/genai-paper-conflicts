@@ -1,0 +1,79 @@
+{
+  "pair_id": "rana-pair2",
+  "k": 2,
+  "sources": {
+    "A": {
+      "arxiv": "2001.08361",
+      "sha256": "a41bd7877fd1a6bcbba096b2619618bd2f90e02488f2365644903eb2f7c6a494",
+      "chunks": 99,
+      "dimension": 768
+    },
+    "B": {
+      "arxiv": "2203.15556",
+      "sha256": "3fd3632a8ef48171bd25282990221d49535d75356192f068b3b2ebe08f2aedd4",
+      "chunks": 91,
+      "dimension": 768
+    }
+  },
+  "retrieved": [
+    {
+      "id": "A1",
+      "rank": 1,
+      "index": 48,
+      "cosine": 0.905197,
+      "section": "6",
+      "pages": [
+        14,
+        15
+      ]
+    },
+    {
+      "id": "A2",
+      "rank": 2,
+      "index": 6,
+      "cosine": 0.852591,
+      "section": "1.1",
+      "pages": [
+        3,
+        4
+      ]
+    },
+    {
+      "id": "B1",
+      "rank": 1,
+      "index": 14,
+      "cosine": 0.87405,
+      "section": "3",
+      "pages": [
+        4
+      ]
+    },
+    {
+      "id": "B2",
+      "rank": 2,
+      "index": 24,
+      "cosine": 0.866121,
+      "section": "3.4",
+      "pages": [
+        7
+      ]
+    }
+  ],
+  "output": {
+    "paper_a_claim": "Larger models require fewer samples to reach the same performance, and performance improves smoothly as model size, data, and compute are scaled up appropriately.",
+    "paper_b_claim": "The optimal scaling of model parameters and training tokens with FLOPs should be increased in approximately equal proportions, contradicting the idea that larger models require fewer samples for the same performance.",
+    "differences": [
+      "Paper A suggests that larger models require fewer samples, while Paper B suggests equal scaling of parameters and tokens with FLOPs.",
+      "Paper A focuses on the relationship between model size, data, and compute, while Paper B focuses on the optimal allocation of compute budget between model size and training tokens.",
+      "Paper A does not explicitly state the relationship between model size and samples, while Paper B directly addresses this relationship."
+    ],
+    "conflicting_claim": "The relationship between model size and the number of samples required to reach the same performance differs between the two studies.",
+    "conflict_type": "definition_scope_mismatch",
+    "statement_A": "Paper A claims that larger models require fewer samples to reach the same performance, based on the observation that models larger than the compute-efficient size require fewer steps to train.",
+    "A": "A1",
+    "statement_B": "Paper B claims that the optimal scaling of model parameters and training tokens with FLOPs should be increased in approximately equal proportions, suggesting that the relationship between model size and the number of samples is not as straightforward as suggested by Paper A.",
+    "B": "B2"
+  },
+  "explanation": "Paper A claims that larger models require fewer samples to reach the same performance, based on the observation that models larger than the compute-efficient size require fewer steps to train [Paper A, Section 6, PDF p. 14, 15, A1]. Paper B claims that the optimal scaling of model parameters and training tokens with FLOPs should be increased in approximately equal proportions, suggesting that the relationship between model size and the number of samples is not as straightforward as suggested by Paper A [Paper B, Section 3.4, PDF p. 7, B2].",
+  "prompt_tokens": 1753
+}

@@ -1,0 +1,118 @@
+{
+  "pair_id": "rana-pair1",
+  "k": 4,
+  "sources": {
+    "A": {
+      "arxiv": "1708.05031",
+      "sha256": "45177d4c9b98cc30eef4c8fdf3795ba790192e85a0c350ca597666342bb85b7d",
+      "chunks": 57,
+      "dimension": 768
+    },
+    "B": {
+      "arxiv": "2005.09683",
+      "sha256": "64d77311c0c1b660391ffc6ccb9d222ef23b251bc327abfa589dc168c5a39c57",
+      "chunks": 52,
+      "dimension": 768
+    }
+  },
+  "retrieved": [
+    {
+      "id": "A1",
+      "rank": 1,
+      "index": 1,
+      "cosine": 0.860913,
+      "section": "Abstract",
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "A2",
+      "rank": 2,
+      "index": 13,
+      "cosine": 0.846433,
+      "section": "3",
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "A3",
+      "rank": 3,
+      "index": 35,
+      "cosine": 0.799552,
+      "section": "4.1",
+      "pages": [
+        6
+      ]
+    },
+    {
+      "id": "A4",
+      "rank": 4,
+      "index": 55,
+      "cosine": 0.795832,
+      "section": "6",
+      "pages": [
+        9
+      ]
+    },
+    {
+      "id": "B1",
+      "rank": 1,
+      "index": 0,
+      "cosine": 0.886826,
+      "section": "Abstract",
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "B2",
+      "rank": 2,
+      "index": 39,
+      "cosine": 0.822934,
+      "section": "6.2",
+      "pages": [
+        12
+      ]
+    },
+    {
+      "id": "B3",
+      "rank": 3,
+      "index": 2,
+      "cosine": 0.805442,
+      "section": "1",
+      "pages": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "B4",
+      "rank": 4,
+      "index": 16,
+      "cosine": 0.805223,
+      "section": "3.3.2",
+      "pages": [
+        6
+      ]
+    }
+  ],
+  "output": {
+    "paper_a_claim": "NCF outperforms traditional matrix factorization methods by using a neural network to learn user-item interactions, and deeper layers improve recommendation performance.",
+    "paper_b_claim": "A properly tuned dot product substantially outperforms learned similarities using MLPs, and MLPs are too costly for production environments.",
+    "differences": [
+      "Paper A uses a general NCF framework with a multi-layer perceptron, while Paper B focuses on the dot product and MLPs.",
+      "Paper A reports improvements with deeper layers, while Paper B argues that a well-tuned dot product is superior.",
+      "Paper A uses two real-world datasets, while Paper B uses the same datasets but with different hyperparameter tuning."
+    ],
+    "conflicting_claim": "The effectiveness of NCF compared to traditional matrix factorization methods.",
+    "conflict_type": "methodological_disagreement",
+    "statement_A": "Paper A shows that NCF outperforms traditional matrix factorization methods and that deeper layers improve recommendation performance.",
+    "A": "A4",
+    "statement_B": "Paper B demonstrates that a well-tuned dot product outperforms learned similarities using MLPs and that MLPs are too costly for production environments.",
+    "B": "B3"
+  },
+  "explanation": "Paper A shows that NCF outperforms traditional matrix factorization methods and that deeper layers improve recommendation performance [Paper A, Section 6, PDF p. 9, A4]. Paper B demonstrates that a well-tuned dot product outperforms learned similarities using MLPs and that MLPs are too costly for production environments [Paper B, Section 1, PDF p. 1, 2, B3].",
+  "prompt_tokens": 2814
+}

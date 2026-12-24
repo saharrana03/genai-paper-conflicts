@@ -1,0 +1,77 @@
+{
+  "pair_id": "rana-pair1",
+  "k": 2,
+  "sources": {
+    "A": {
+      "arxiv": "1708.05031",
+      "sha256": "45177d4c9b98cc30eef4c8fdf3795ba790192e85a0c350ca597666342bb85b7d",
+      "chunks": 57,
+      "dimension": 768
+    },
+    "B": {
+      "arxiv": "2005.09683",
+      "sha256": "64d77311c0c1b660391ffc6ccb9d222ef23b251bc327abfa589dc168c5a39c57",
+      "chunks": 52,
+      "dimension": 768
+    }
+  },
+  "retrieved": [
+    {
+      "id": "A1",
+      "rank": 1,
+      "index": 1,
+      "cosine": 0.860913,
+      "section": "Abstract",
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "A2",
+      "rank": 2,
+      "index": 13,
+      "cosine": 0.846433,
+      "section": "3",
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "B1",
+      "rank": 1,
+      "index": 0,
+      "cosine": 0.886826,
+      "section": "Abstract",
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "B2",
+      "rank": 2,
+      "index": 39,
+      "cosine": 0.822934,
+      "section": "6.2",
+      "pages": [
+        12
+      ]
+    }
+  ],
+  "output": {
+    "paper_a_claim": "NCF framework outperforms state-of-the-art methods and deeper layers improve recommendation performance.",
+    "paper_b_claim": "Properly tuned dot product outperforms learned similarities, and MLPs are too costly for production environments.",
+    "differences": [
+      "Paper A uses a general NCF framework, while Paper B focuses on MLPs at the output layer of DNNs.",
+      "Paper A reports improvements over state-of-the-art methods, while Paper B compares to a well-tuned dot product baseline.",
+      "Paper A uses two real-world datasets, while Paper B uses different data for evaluation."
+    ],
+    "conflicting_claim": "The effectiveness of NCF compared to traditional matrix factorization methods.",
+    "conflict_type": "methodological_disagreement",
+    "statement_A": "Experiments on two real-world datasets show significant improvements of our proposed NCF framework over the state-of-the-art methods. Empirical evidence shows that using deeper layers of neural networks offers better recommendation performance.",
+    "A": "A2",
+    "statement_B": "First, we show that with a proper hyperparameter selection, a simple dot product substantially outperforms the proposed learned similarities. Second, while a MLP can in theory approximate any function, we show that it is non-trivial to learn a dot product with an MLP.",
+    "B": "B1"
+  },
+  "explanation": "Experiments on two real-world datasets show significant improvements of our proposed NCF framework over the state-of-the-art methods [Paper A, Section 3, PDF p. 3, A2]. Empirical evidence shows that using deeper layers of neural networks offers better recommendation performance [Paper A, Section 3, PDF p. 3, A2]. First, we show that with a proper hyperparameter selection, a simple dot product substantially outperforms the proposed learned similarities [Paper B, Abstract, PDF p. 1, B1]. Second, while a MLP can in theory approximate any function, we show that it is non-trivial to learn a dot product with an MLP [Paper B, Abstract, PDF p. 1, B1].",
+  "prompt_tokens": 1628
+}

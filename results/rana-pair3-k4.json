@@ -1,0 +1,119 @@
+{
+  "pair_id": "rana-pair3",
+  "k": 4,
+  "sources": {
+    "A": {
+      "arxiv": "2206.07682",
+      "sha256": "f457f08102eb381f2300e1653bf4c82a9aa5dce0eb8dba8fe744ccc2500c3755",
+      "chunks": 74,
+      "dimension": 768
+    },
+    "B": {
+      "arxiv": "2304.15004",
+      "sha256": "e3ecd65d314d8383d6e696abc9fa7a3fd58f79bf4e54e5f5bb0e46dd15faefc5",
+      "chunks": 40,
+      "dimension": 768
+    }
+  },
+  "retrieved": [
+    {
+      "id": "A1",
+      "rank": 1,
+      "index": 0,
+      "cosine": 0.920398,
+      "section": "Abstract",
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "A2",
+      "rank": 2,
+      "index": 1,
+      "cosine": 0.893828,
+      "section": "1",
+      "pages": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "A3",
+      "rank": 3,
+      "index": 27,
+      "cosine": 0.87091,
+      "section": "5.2",
+      "pages": [
+        8
+      ]
+    },
+    {
+      "id": "A4",
+      "rank": 4,
+      "index": 3,
+      "cosine": 0.868713,
+      "section": "2",
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "B1",
+      "rank": 1,
+      "index": 0,
+      "cosine": 0.901528,
+      "section": "Abstract",
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "B2",
+      "rank": 2,
+      "index": 2,
+      "cosine": 0.861787,
+      "section": "1",
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "B3",
+      "rank": 3,
+      "index": 29,
+      "cosine": 0.861054,
+      "section": "7",
+      "pages": [
+        9
+      ]
+    },
+    {
+      "id": "B4",
+      "rank": 4,
+      "index": 3,
+      "cosine": 0.860962,
+      "section": "1",
+      "pages": [
+        1,
+        2
+      ]
+    }
+  ],
+  "output": {
+    "paper_a_claim": "Large language models exhibit emergent abilities, which are abilities not present in smaller models but present in larger models, and these abilities cannot be predicted by extrapolating performance improvements from smaller models.",
+    "paper_b_claim": "The appearance of emergent abilities in large language models may be due to the choice of metrics rather than fundamental changes in model behavior with scale.",
+    "differences": [
+      "Paper A defines emergent abilities as abilities not present in smaller models but present in larger models, while Paper B suggests that emergent abilities may be a result of metric choice.",
+      "Paper A discusses the unpredictability and sharpness of emergent abilities, while Paper B questions the existence of these abilities based on metric choice.",
+      "Paper A presents emergent abilities as a phenomenon, while Paper B proposes an alternative explanation for the observed phenomena."
+    ],
+    "conflicting_claim": "Large language models exhibit emergent abilities that are unpredictable and sharp, which cannot be predicted by scaling laws.",
+    "conflict_type": "definition_scope_mismatch",
+    "statement_A": "Paper A claims that emergent abilities are a fundamental property of large language models, while Paper B suggests that emergent abilities may be a result of the researcher's choice of metrics.",
+    "A": "A4",
+    "statement_B": "Paper B argues that the appearance of emergent abilities may be an artifact of the metric choice rather than a fundamental change in model behavior.",
+    "B": "B3"
+  },
+  "explanation": "Paper A claims that emergent abilities are a fundamental property of large language models, while Paper B suggests that emergent abilities may be a result of the researcher's choice of metrics [Paper A, Section 2, PDF p. 2, A4]. Paper B argues that the appearance of emergent abilities may be an artifact of the metric choice rather than a fundamental change in model behavior [Paper B, Section 7, PDF p. 9, B3].",
+  "prompt_tokens": 3093
+}

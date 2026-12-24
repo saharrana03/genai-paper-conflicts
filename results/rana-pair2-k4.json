@@ -1,0 +1,121 @@
+{
+  "pair_id": "rana-pair2",
+  "k": 4,
+  "sources": {
+    "A": {
+      "arxiv": "2001.08361",
+      "sha256": "a41bd7877fd1a6bcbba096b2619618bd2f90e02488f2365644903eb2f7c6a494",
+      "chunks": 99,
+      "dimension": 768
+    },
+    "B": {
+      "arxiv": "2203.15556",
+      "sha256": "3fd3632a8ef48171bd25282990221d49535d75356192f068b3b2ebe08f2aedd4",
+      "chunks": 91,
+      "dimension": 768
+    }
+  },
+  "retrieved": [
+    {
+      "id": "A1",
+      "rank": 1,
+      "index": 48,
+      "cosine": 0.905197,
+      "section": "6",
+      "pages": [
+        14,
+        15
+      ]
+    },
+    {
+      "id": "A2",
+      "rank": 2,
+      "index": 6,
+      "cosine": 0.852591,
+      "section": "1.1",
+      "pages": [
+        3,
+        4
+      ]
+    },
+    {
+      "id": "A3",
+      "rank": 3,
+      "index": 12,
+      "cosine": 0.848894,
+      "section": "1.2",
+      "pages": [
+        5,
+        6
+      ]
+    },
+    {
+      "id": "A4",
+      "rank": 4,
+      "index": 50,
+      "cosine": 0.845823,
+      "section": "6",
+      "pages": [
+        15
+      ]
+    },
+    {
+      "id": "B1",
+      "rank": 1,
+      "index": 14,
+      "cosine": 0.87405,
+      "section": "3",
+      "pages": [
+        4
+      ]
+    },
+    {
+      "id": "B2",
+      "rank": 2,
+      "index": 24,
+      "cosine": 0.866121,
+      "section": "3.4",
+      "pages": [
+        7
+      ]
+    },
+    {
+      "id": "B3",
+      "rank": 3,
+      "index": 9,
+      "cosine": 0.846423,
+      "section": "2",
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "B4",
+      "rank": 4,
+      "index": 3,
+      "cosine": 0.838042,
+      "section": "1",
+      "pages": [
+        1,
+        2
+      ]
+    }
+  ],
+  "output": {
+    "paper_a_claim": "Optimal model size and training tokens should be scaled in equal proportions with compute budget, and larger models are more sample efficient.",
+    "paper_b_claim": "Optimal model size and training tokens should be increased equally with more compute, contradicting the previous recommendation of a 5.5x increase in model size for a 10x increase in compute budget.",
+    "differences": [
+      "Paper A suggests a 5.5x increase in model size for a 10x increase in compute budget, while Paper B suggests equal scaling of model size and training tokens.",
+      "Paper A focuses on the optimal allocation of compute between model size and training tokens, while Paper B directly compares different methods to estimate this allocation.",
+      "Paper A discusses the impact of learning rate schedules, while Paper B does not mention this aspect."
+    ],
+    "conflicting_claim": "The optimal scaling of model size and training tokens with compute budget differs between the two studies.",
+    "conflict_type": "methodological_disagreement",
+    "statement_A": "Paper A recommends a 5.5x increase in model size for a 10x increase in compute budget, while Paper B suggests equal scaling of model size and training tokens.",
+    "A": "A4",
+    "statement_B": "Paper B finds that model size and the amount of training data should be increased in approximately equal proportions with increasing compute budget, contradicting the recommendation in Paper A.",
+    "B": "B4"
+  },
+  "explanation": "Paper A recommends a 5.5x increase in model size for a 10x increase in compute budget, while Paper B suggests equal scaling of model size and training tokens [Paper A, Section 6, PDF p. 15, A4]. Paper B finds that model size and the amount of training data should be increased in approximately equal proportions with increasing compute budget, contradicting the recommendation in Paper A [Paper B, Section 1, PDF p. 1, 2, B4].",
+  "prompt_tokens": 2761
+}
