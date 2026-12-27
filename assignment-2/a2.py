@@ -8,7 +8,8 @@ from urllib.request import Request, urlopen
 import faiss
 import numpy as np
 
-from conflicts import ROOT, STRUCTURED_ONE_SHOT, CONFLICT_TYPES, arxiv_id
+from course_paths import ROOT, A1
+from conflicts import STRUCTURED_ONE_SHOT, CONFLICT_TYPES, arxiv_id
 from citations import validate
 from sections import read_pdf, chunk_lines
 
@@ -30,7 +31,7 @@ def save(path, data):
 
 def pairs():
     return [{k: row[k] for k in ('pair_id','paper_a','paper_b')}
-            for row in map(read, sorted((ROOT/'gold').glob('*.json')))]
+            for row in map(read, sorted((A1/'gold').glob('*.json')))]
 
 
 def api(endpoint, data=None):
@@ -56,7 +57,7 @@ def embed(texts, kind):
 def retrieve(pair, pdf_dir, work):
     pid = pair['pair_id']
     # Use the same frozen abstract-only hypothesis for both conditions.
-    query = read(ROOT/'outputs'/f'{pid}__zero_shot.json')['output']['conflicting_claim']
+    query = read(A1/'outputs'/f'{pid}__zero_shot.json')['output']['conflicting_claim']
     q = embed([query], 'query')
     hits, sources = [], {}
     for side in 'AB':
@@ -162,8 +163,8 @@ def generate(work):
 
 if __name__=='__main__':
     parser = argparse.ArgumentParser()
-    parser.add_argument('--papers',type=Path,default=ROOT.parent/'papers')
-    parser.add_argument('--run',type=Path,default=ROOT.parent/'a2-local')
+    parser.add_argument('--papers',type=Path,default=ROOT.parent.parent/'papers')
+    parser.add_argument('--run',type=Path,default=ROOT.parent.parent/'a2-local')
     parser.add_argument('--resume-generation',action='store_true')
     args=parser.parse_args()
     if args.resume_generation:

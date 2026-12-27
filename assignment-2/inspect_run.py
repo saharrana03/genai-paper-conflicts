@@ -83,7 +83,7 @@ def inspect(work, papers, verify_ranks=False):
 if __name__=='__main__':
     parser = argparse.ArgumentParser()
     parser.add_argument('work',type=Path)
-    parser.add_argument('--papers',type=Path,default=ROOT.parent/'papers')
+    parser.add_argument('--papers',type=Path,default=ROOT.parent.parent/'papers')
     parser.add_argument('--verify-ranks', action='store_true',help='Re-embed queries locally for a NumPy check')
     args=parser.parse_args()
     inspect(args.work,args.papers,args.verify_ranks)

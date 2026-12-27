@@ -4,7 +4,7 @@ The unit of classification is one paper pair. The denominator for each method is
 
 ## Baselines and model selection
 
-The six preserved answers in outputs/ give 1/3 for S1 and 2/3 for S2. Pair 3 splits the two methods. S1 has the higher original explanation ratings, but S2 was selected for its higher exact classification accuracy. The report's original narrative gave S1 an extra correct case. All six file-level predictions remain unchanged.
+The six preserved answers in `assignment-1/outputs/` give 1/3 for S1 and 2/3 for S2. Pair 3 splits the two methods. S1 has the higher original explanation ratings, but S2 was selected for its higher exact classification accuracy. The report's original narrative gave S1 an extra correct case. All six file-level predictions remain unchanged.
 
 The retrieval query is the frozen S1 conflicting claim, identical at both depths. That field contains a complete proposition for all three pairs. Several S2 claim fields only name a topic. Using an earlier model hypothesis can bias retrieval toward confirming it. Generation reuses S2 including its worked example and category definitions. A schema asks for the two sides of the explanation with their source IDs. The renderer copies each model-selected ID to every sentence of its field, together with the section and PDF pages. It never substitutes a better citation. The saved output fields preserve the model wording, including mistakes.
 
